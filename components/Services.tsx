@@ -1,3 +1,4 @@
+
 import React from 'react';
 import RightArrowIcon from './icons/RightArrowIcon';
 
@@ -5,25 +6,25 @@ const servicesData = [
   {
     title: 'DATA INSTALLATION AND REPAIRS',
     description: 'Structured cabling and network installation for seamless, high-speed connectivity.',
-    imageUrl: 'https://images.unsplash.com/photo-1665686306574-1ace09918530?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+    imageUrl: 'https://images.unsplash.com/photo-1611048264355-2e11099684b3?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     overlay: 'dark',
   },
   {
     title: 'ELECTRICAL SUPPLY AND MAINTENANCE',
     description: 'Comprehensive electrical services, from panel upgrades to routine maintenance, ensuring safety and reliability.',
-    imageUrl: 'https://images.unsplash.com/photo-1487849245422-d59599542a1d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+    imageUrl: 'https://images.unsplash.com/photo-1619623639735-a68a57a8084a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     overlay: 'dark',
   },
   {
     title: 'CCTV INSTALLATION AND REPAIRS',
     description: 'Professional installation and maintenance of high-definition surveillance systems for total peace of mind.',
-    imageUrl: 'https://images.unsplash.com/photo-1617278881249-5431362788e2?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+    imageUrl: 'https://images.unsplash.com/photo-1617221742422-d53c5a7a9a1b?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     overlay: 'dark',
   },
   {
     title: 'SOLAR INSTALLATION AND REPAIR',
     description: 'Expert installation and maintenance for efficient, cost-saving solar power systems.',
-    imageUrl: 'https://images.unsplash.com/photo-1599494192669-c74c5689427e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+    imageUrl: 'https://images.unsplash.com/photo-1594269806353-611bb4f6828a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     overlay: 'orange',
   },
 ];
